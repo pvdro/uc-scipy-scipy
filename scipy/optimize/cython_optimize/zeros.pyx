@@ -46,12 +46,6 @@ cdef double newton(callback_type_tup func, double p0, callback_type_tup fprime, 
 cdef double bisect(callback_type_tup f, double xa, double xb, tuple args, double xtol, double rtol, int iter):
     cdef c_zeros.scipy_zeros_parameters myparams
     # create params struct
-    print('args =')
-    print(args)
     myparams.args = <cpython.PyObject *> args
     myparams.function = f
-    print('f(xa, args) =')
-    print(f(xa, args))
-    print('f(xb, args) =')
-    print(f(xb, args))
     return c_zeros.bisect(scipy_zeros_functions_func, xa, xb, xtol, rtol, iter, <c_zeros.default_parameters *> &myparams)
