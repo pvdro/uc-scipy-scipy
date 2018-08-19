@@ -1,12 +1,12 @@
 cimport cpython
 
-ctypedef double (*callback_type_tup)(double, tuple)
+ctypedef double (*callback_type_tuple)(double, tuple)
 
 ctypedef struct scipy_zeros_parameters:
     int funcalls
     int iterations
     int error_num
-    callback_type_tup function
+    callback_type_tuple function
     cpython.PyObject *args
 
 ctypedef double (*callback_type)(double, scipy_zeros_parameters*)
