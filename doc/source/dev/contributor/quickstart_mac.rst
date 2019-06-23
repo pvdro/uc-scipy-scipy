@@ -3,16 +3,18 @@
 .. _quickstart-mac:
 
 ================================================
-Development Environment Quickstart Quide (macOS)
+Development Environment Quickstart Guide (macOS)
 ================================================
 
 This quickstart guide will cover:
 
-* setting up and maintaining a development environment, including installing compilers and SciPy dependencies;
+* setting up and maintaining a development environment, including installing compilers and SciPy build dependencies;
 * creating a personal fork of the SciPy repository on GitHub;
 * using git to manage a local repository with development branches;
 * performing an in-place build of SciPy; and
-* creating a virtual environment that adds this development version of SciPy to the Python path on macOS.
+* creating a virtual environment that adds this development version of SciPy to the Python path
+
+in macOS.
 
 Its companion videos `Anaconda SciPy Dev: Part I (macOS)`_ and `Anaconda SciPy Dev: Part II (macOS)`_ show many of the steps being performed. This guide may diverge slightly from the videos over time with the goal of keeping this guide the simplest, up-to-date procedure.
 
