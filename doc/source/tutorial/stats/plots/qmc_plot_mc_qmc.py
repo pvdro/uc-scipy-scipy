@@ -1,3 +1,4 @@
+"""MC vs QMC in terms of space filling."""
 from scipy.stats import qmc
 import numpy as np
 
@@ -14,7 +15,7 @@ sample = {}
 # MC
 sample['MC'] = rng.random((n_sample, dim))
 
-# Sobol
+# Sobol'
 engine = qmc.Sobol(d=dim, seed=rng)
 sample["Sobol'"] = engine.random(n_sample)
 
