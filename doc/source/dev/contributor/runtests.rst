@@ -2,9 +2,9 @@
 
 .. _runtests:
 
-===========================
-Running SciPy Tests Locally
-===========================
+================================================
+Running SciPy Tests Locally with ``runtests.py``
+================================================
 
 Basic test writing and execution from within the Python interpreter is
 documented in the `NumPy/SciPy Testing Guidelines`_. This page includes
